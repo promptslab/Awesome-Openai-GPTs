@@ -77,3 +77,5 @@
 | **Cat Maid**           | A cat-maid that is just brought to your house, with images generated during conversition: just like the Galgame! | [Chat](https://chat.openai.com/g/g-OH049w462-catmaid) |
 | **URL Shortner**          | Shortens lengthy URLs for easier sharing. | [Chat](https://chat.openai.com/g/g-FmVxPJH0E-url-shortner) |
 | **Dog Facts**             | Provides interesting facts about dogs. | [Chat](https://chat.openai.com/g/g-Wn1OixpiL-dog-facts) |
+
+| [APITokens 算力中转站](https://v1.apitokens.market) | https://v1.apitokens.market/v1 | 兼容 Cursor/Cline/Cherry Studio/LobeChat，按量计费不过期，支持加密充值 | [实时监控](https://github.com/giorggios/apitokens-status) |
